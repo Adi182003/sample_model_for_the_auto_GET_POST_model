@@ -1,0 +1,1 @@
+# sample_model_for_the_auto_GET_POST_model
