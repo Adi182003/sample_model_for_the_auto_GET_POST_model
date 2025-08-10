@@ -8,6 +8,7 @@ This FastAPI project allows you to:
 
 ## Setup Instructions
 
+
 1. Create a virtual environment:
 
 ```bash
